@@ -1,0 +1,4 @@
+Plastic 85.0
+Glass 142.0
+Paper 10.0
+Metal 30.0
